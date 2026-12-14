@@ -1,0 +1,7 @@
+name = "portfolio-ai"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+# Your website address(es), comma separated, no trailing slash. Change YOUR-USERNAME.
+ALLOWED_ORIGINS = "https://YOUR-USERNAME.github.io"
