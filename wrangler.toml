@@ -1,0 +1,7 @@
+name = "portfolio-ai"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+# Your website address(es), comma separated, no trailing slash.
+ALLOWED_ORIGINS = "https://mansabirai.com.np,https://www.mansabirai.com.np,https://raimansabi63-cmyk.github.io"
